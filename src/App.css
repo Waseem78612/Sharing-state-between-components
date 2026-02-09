@@ -1,0 +1,13 @@
+@import "tailwindcss";
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+body {
+  background-color: #212020;
+  font-family: "Arial", sans-serif;
+  color: white;
+}
